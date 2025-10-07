@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toko Online Batik Nusantara</title>
+  <style>
+    /* === Gaya Dasar === */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+    }
+
+    /* === Header === */
+    header {
+      background-color: #cc0099;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* === Banner === */
+    .banner {
+      text-align: center;
+      background-color: white;
+      padding: 20px 0;
+    }
+
+    .banner img {
+      width: 90%;
+      max-width: 900px;
+      border-radius: 10px;
+    }
+
+    .banner h2 {
+      margin-top: 10px;
+      font-size: 28px;
+      color: #cc0099;
+      font-family: 'Trebuchet MS', sans-serif;
+      letter-spacing: 2px;
+    }
+
+    /* === Kontainer Produk === */
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    /* === Daftar Produk === */
+    .produk-list {
+      flex: 3;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 15px;
+    }
+
+    .produk {
+      background-color: white;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .produk img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .produk h3 {
+      font-size: 14px;
+      color: #333;
+      margin: 5px 0;
+    }
+
+    .produk p {
+      font-size: 13px;
+      color: #cc0099;
+      font-weight: bold;
+      margin: 3px 0;
+    }
+
+    /* === Sidebar Rekomendasi === */
+    .sidebar {
+      flex: 1;
+      background-color: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      height: fit-content;
+    }
+
+    .sidebar h3 {
+      text-align: center;
+      color: #cc0099;
+    }
+
+    .sidebar img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .sidebar p {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* === Footer === */
+    footer {
+      background-color: #eaeaea;
+      padding: 30px 0;
+      display: flex;
+      justify-content: space-around;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    footer h4 {
+      color: #cc0099;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      text-decoration: none;
+      color: #555;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer a:hover {
+      color: #cc0099;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Toko Online</h1>
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Produk</a>
+      <a href="#">Member</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <div class="banner">
+    <img src="https://i.ibb.co/zhPP7tr/batik-banner.jpg" alt="Banner Batik">
+    <h2>Batik Nusantara</h2>
+  </div>
+
+  <!-- Konten Utama -->
+  <div class="container">
+    <!-- Daftar Produk -->
+    <div class="produk-list">
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Putih</h3>
+        <p>Rp 78.000</p>
+      </div>
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Muslimah</h3>
+        <p>Rp 82.000</p>
+      </div>
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Elegant</h3>
+        <p>Rp 76.000</p>
+      </div>
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Sekolah</h3>
+        <p>Rp 80.000</p>
+      </div>
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Casual</h3>
+        <p>Rp 79.000</p>
+      </div>
+      <div class="produk">
+        <img src="https://via.placeholder.com/150x180.png?text=Hijab" alt="Produk">
+        <h3>Hijab Modern</h3>
+        <p>Rp 82.000</p>
+      </div>
+    </div>
+
+    <!-- Sidebar Rekomendasi -->
+    <div class="sidebar">
+      <h3>Rekomendasi</h3>
+      <img src="https://via.placeholder.com/250x300.png?text=Batik+Coklat" alt="Batik Coklat">
+      <p>Baju Batik Coklat<br>Rp 369.000</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <h4>QUESTIONS</h4>
+      <a href="#">How to Buy</a>
+      <a href="#">Payment</a>
+    </div>
+    <div>
+      <h4>CATEGORIES</h4>
+      <a href="#">Batik Lengan Panjang</a>
+      <a href="#">Batik Lengan Pendek</a>
+    </div>
+    <div>
+      <h4>FOLLOW US</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </footer>
+
+</body>
+</html>
